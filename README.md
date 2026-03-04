@@ -140,7 +140,7 @@ This grammar follows TextMate/Sublime scope naming conventions for compatibility
 
 Found an issue or want to improve the syntax definition? Contributions are welcome!
 
-- Report issues on [GitHub Issues](https://github.com/nandos/sublime-text-csound/issues)
+- Report issues on [GitHub Issues](https://github.com/Nandos0804/sublime-text-csound/issues)
 - Submit pull requests with improvements
 
 ## License
