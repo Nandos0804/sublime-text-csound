@@ -57,27 +57,28 @@ If you want to manually set the syntax for a file:
 ```csound
 <CsoundSynthesizer>
 <CsOptions>
--odac
+-odac     
 </CsOptions>
 <CsInstruments>
-sr = 44100
-kr = 4410
-ksmps = 10
-nchnls = 2
+
+maxamp@global:i = 0dbfs / 5
 
 instr 1
-  aOsc oscil 0.1, 440, 1
-  out aOsc, aOsc
+  freq:i = 444
+  ramp:k = linseg(maxamp,p3,0)
+  sound:a = poscil(ramp,freq)
+  outall(sound)
 endin
-
 </CsInstruments>
 <CsScore>
-f 1 0 4096 10 1
-i 1 0 2
+i 1  0 2 
 e
 </CsScore>
 </CsoundSynthesizer>
+
 ```
+
+Example taken from https://csound.com/manual/intro/whats-new-in-csound-7/
 
 ## What to Expect
 
